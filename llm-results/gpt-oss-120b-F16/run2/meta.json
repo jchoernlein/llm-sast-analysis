@@ -1,0 +1,27 @@
+{
+  "args": {
+    "benchmark": "/scratch/jmhoernlein/BenchmarkJava",
+    "expected": null,
+    "model": "gpt-oss-120b-F16",
+    "host": "http://127.0.0.1:32679",
+    "run": 2,
+    "outdir": "/home/jmhoernlein/llm/llm-results/gpt-oss-120b-F16",
+    "temperature": 0.7,
+    "seed": null,
+    "limit": null,
+    "per_category": null,
+    "constrain": false,
+    "workers": 4,
+    "max_tokens": 4096,
+    "reasoning_effort": "medium",
+    "json_mode": false,
+    "retries": 3,
+    "timeout": 1800,
+    "wait": 0
+  },
+  "system_prompt": "You are a security code auditor. Analyze the Java servlet code and decide whether it contains an exploitable security vulnerability. Trace whether untrusted input actually reaches a sensitive operation without effective sanitization; do not flag code that is safe. Respond ONLY with JSON of the form {\"vulnerable\": true|false, \"cwe\": <integer CWE ID or null>, \"line\": <integer or null>, \"reason\": \"<one sentence>\"}.",
+  "n_tests": 2740,
+  "slurm_job_id": "58612679",
+  "server_model_path": "/scratch/jmhoernlein/gpt-oss-120b-F16.gguf",
+  "server_build": "b9166-cc7200bf1"
+}
